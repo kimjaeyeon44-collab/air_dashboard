@@ -6,7 +6,7 @@
 
 | 항목 | 내용 |
 |---|---|
-| 🔗 배포 링크 | https://kimjaeyeon.44.github.io/air_dashboard/ |
+| 🔗 배포 링크 | https://kimjaeyeon44-collab.github.io/air_dashboard/ |
 | 👤 채점용 계정 | kmoonki@hywoman.ac.kr / 123456 / 홍길동 |
 | 📊 공공데이터 | 한국환경공단_에어코리아_대기오염정보 |
 | 🛠 기술 스택 | Flutter Web, Firebase, 공공데이터포털 Open API, GitHub Pages |
